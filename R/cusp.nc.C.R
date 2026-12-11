@@ -1,5 +1,5 @@
 `cusp.nc.C` <-
-function (alpha, beta, subdivisions = 100, rel.tol = .Machine$double.eps^0.25, 
+function (alpha, beta, subdivisions = 100, rel.tol = .Machine$double.eps^0.75, 
     abs.tol = rel.tol, stop.on.error = TRUE, aux = NULL, keep.order = TRUE) 
 {
     limit <- as.integer(subdivisions)

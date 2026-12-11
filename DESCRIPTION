@@ -1,7 +1,7 @@
 Package: cusp
 Type: Package
 Title: Cusp-Catastrophe Model Fitting Using Maximum Likelihood
-Version: 2.3.8
+Version: 2.3.9
 Imports: stats, graphics, grDevices, utils
 Authors@R: person(given = c("Raoul", "P.", "P.", "P."),
                         family = "Grasman",
@@ -17,9 +17,9 @@ Description: Cobb's maximum likelihood method for cusp-catastrophe modeling
         fitting, and several utility functions for plotting, and for comparing the
         model to linear regression and logistic curve models.
 License: GPL-2
-Repository: CRAN
-Packaged: 2024-08-16 23:35:46 UTC; r13828
-Author: Raoul P. P. P. Grasman [aut, cre, cph]
-    (<https://orcid.org/0000-0001-7458-1272>)
+Packaged: 2026-12-11 00:51:58 UTC; raoul
+Author: Raoul P. P. P. Grasman [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0001-7458-1272>)
 Maintainer: Raoul P. P. P. Grasman <rgrasman@uva.nl>
-Date/Publication: 2024-08-17 07:10:02 UTC
+Repository: CRAN
+Date/Publication: 2026-12-11 03:20:12 UTC

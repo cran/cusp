@@ -1,5 +1,4 @@
 ### R code from vignette source 'cusp-hands-on-examples.Rnw'
-### Encoding: UTF-8
 
 ###################################################
 ### code chunk number 1: cusp-hands-on-examples.Rnw:41-42
@@ -222,5 +221,3 @@ if(require(plot3D)){
 ###################################################
 fit <- cusp(y~y, alpha~a, beta~b)
 summary(fit)
-
-

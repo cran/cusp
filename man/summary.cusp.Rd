@@ -76,7 +76,7 @@ The function \code{summary.cusp} computes and returns a list of summary statisti
     Hartelman PAI (1997). \emph{Stochastic Catastrophe Theory.} Amsterdam: University of Amsterdam, PhD thesis.
 
     Cobb L (1998). \emph{An Introduction to Cusp Surface Analysis.}
-        \cr https://www.aetheling.com/models/cusp/Intro.htm.
+        \cr https://web.archive.org/web/20261207105928/http://www.aetheling.com/models/cusp/Intro.htm.
  }
 \author{ Raoul Grasman }
 %\note{ Any furher points for the user?

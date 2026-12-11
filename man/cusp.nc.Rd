@@ -11,7 +11,7 @@
 \usage{
 cusp.nc(alpha, beta, mom.order = 0, ...)
 cusp.nc.c(alpha, beta, ..., keep.order = TRUE) 
-cusp.nc.C(alpha, beta, subdivisions = 100, rel.tol = .Machine$double.eps^0.25, 
+cusp.nc.C(alpha, beta, subdivisions = 100, rel.tol = .Machine$double.eps^0.75, 
     abs.tol = rel.tol, stop.on.error = TRUE, aux = NULL, keep.order = TRUE) 
 cusp.nc.vec(alpha, beta, ..., keep.order = FALSE) 
 
